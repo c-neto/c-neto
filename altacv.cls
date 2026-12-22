@@ -99,6 +99,7 @@
     \medskip
     \medskip
     \medskip
+    \medskip
     {\footnotesize\@personalinfo\par}
     \ifdef{\@photodiameter}{%
     \end{minipage}\hfill%
