@@ -2,7 +2,7 @@ name: Build CV
 
 env:
   CV_TEX_FILE: c-neto-cv.tex
-  CV_PDF_FILE: carlos-neto-cv.pdf
+  CV_PDF_FILE: carlos-neto-cv-latex.pdf
 
 on:
   push:
