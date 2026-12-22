@@ -11,6 +11,8 @@ on:
     paths:
       - altacv.cls
       - c-neto-cv.tex
+      - cert-logos/**
+      - profile.png
   workflow_dispatch: {}
 
 permissions:

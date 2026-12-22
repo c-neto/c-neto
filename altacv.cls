@@ -15,7 +15,7 @@
 \LoadClass{extarticle}
 
 \RequirePackage[margin=0cm]{geometry}
-\RequirePackage{fontawesome}
+\RequirePackage{fontawesome5}
 
 %% v1.1: Optionally load academicons
 \if@academicons
@@ -58,8 +58,8 @@
 
 \newcommand{\emailsymbol}{\faAt}
 \newcommand{\phonesymbol}{\faPhone}
-\newcommand{\homepagesymbol}{\faChain}
-\newcommand{\locationsymbol}{\faMapMarker}
+\newcommand{\homepagesymbol}{\faLink}
+\newcommand{\locationsymbol}{\faMapMarker*}
 \newcommand{\linkedinsymbol}{\faLinkedin}
 \newcommand{\twittersymbol}{\faTwitter}
 \newcommand{\githubsymbol}{\faGithub}
